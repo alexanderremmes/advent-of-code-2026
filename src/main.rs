@@ -1,5 +1,5 @@
 mod day1;
-// mod day2;
+mod day2;
 // mod day3;
 // mod day4;
 // mod day5;
@@ -32,7 +32,7 @@ fn main() {
 
     let (result_task1, result_task2): (String, String) = match day.as_str() {
         "1" => day1::solve(input),
-        // "2" =>
+        "2" => day2::solve(input),
         // "3" =>
         // "4" =>
         // "5" =>
