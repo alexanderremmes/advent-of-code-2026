@@ -10,9 +10,7 @@ fn task_one(input: &str) -> u32 {
 
     input
         .chars()
-        .map(|c| {
-            COLORS.find(c).unwrap() as u32
-        })
+        .map(|c| COLORS.find(c).unwrap() as u32)
         .for_each(|index| {
             let local_distance = (5 + index - position) % 6 + 1;
             distance += local_distance;
@@ -24,7 +22,11 @@ fn task_one(input: &str) -> u32 {
 
 fn task_two(input: &str) -> usize {
     let distance = input.len() * 6;
-    let walk_next_loss = input.chars().map(|c| "rvbgyo".find(c).unwrap()).max().unwrap();
+    let walk_next_loss = input
+        .chars()
+        .map(|c| "rvbgyo".find(c).unwrap())
+        .max()
+        .unwrap();
 
     distance - walk_next_loss
 }

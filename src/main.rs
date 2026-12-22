@@ -1,6 +1,6 @@
 mod day1;
 mod day2;
-// mod day3;
+mod day3;
 // mod day4;
 // mod day5;
 // mod day6;
@@ -26,14 +26,13 @@ mod day2;
 fn main() {
     let day = std::env::args().nth(1).unwrap_or_else(|| "1".into());
     let path = format!("inputs/day{day}.txt");
-    let input =
-        std::fs::read_to_string(&path).unwrap_or_else(|e| panic!("Can't read {path}: {e}"));
+    let input = std::fs::read_to_string(&path).unwrap_or_else(|e| panic!("Can't read {path}: {e}"));
     let input = input.trim_end();
 
     let (result_task1, result_task2): (String, String) = match day.as_str() {
         "1" => day1::solve(input),
         "2" => day2::solve(input),
-        // "3" =>
+        "3" => day3::solve(input),
         // "4" =>
         // "5" =>
         // "6" =>
